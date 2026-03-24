@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 3 - สร้างวงกลมด้วย CSS</title>
+    <style>
+        
+        body {
+            background-color: rgb(199, 198, 198); 
+            padding: 20px;
+        }
+        .spiner {
+            background-color: orangered; 
+            height: 200px; 
+            width: 200px; 
+            border-radius: 50%; 
+            border: 25px solid white; 
+            border-top: 20px solid indigo; 
+            animation: ani 2.5s linear infinite; 
+            margin-bottom: 20px;
+        }
+        .spiner2 {
+            background-color: hotpink; 
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            border: 25px solid white;
+            border-top: 20px solid gray; 
+            animation: ani 2.5s linear infinite; 
+        }
+        @keyframes ani {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>68082011 ธนกฤต ทิพวัฒน์</h1> 
+    <h2>เลขที่: 68082011 กลุ่มเรียน: L002</h2> 
+    <hr>
+
+    <div class="spiner"></div>
+    <div class="spiner2"></div>
+
+</body>
+</html>
